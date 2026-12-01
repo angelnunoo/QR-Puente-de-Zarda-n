@@ -301,7 +301,7 @@ h1 {
 
 footer {
     margin-top: 52px;
-    padding: 26px 0 12px;
+    padding: 26px 0 72px;
     border-top: 2px solid var(--terracotta);
     color: var(--muted);
     font-size: 12px;
@@ -313,18 +313,25 @@ footer {
     line-height: 1.7;
 }
 
-.esprova-credit {
-    position: fixed;
-    right: 14px;
-    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
-    z-index: 20;
+.footer-credit {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 12px;
+    margin-bottom: 0;
+    text-align: right;
+}
+
+.footer-credit-link {
+    min-height: 44px;
     display: inline-flex;
     align-items: center;
     gap: 7px;
     padding: 8px 11px;
     border: 1px solid #fff9ef66;
     border-radius: 999px;
-    background: rgb(51 32 24 / 94%);
+    background: var(--terracotta-deep);
     box-shadow: 0 4px 16px #2b190e35;
     color: var(--cream);
     font-family: Arial, sans-serif;
@@ -336,7 +343,7 @@ footer {
     backdrop-filter: blur(7px);
 }
 
-.esprova-credit:hover {
+.footer-credit-link:hover {
     border-color: var(--amber);
 }
 
